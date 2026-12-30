@@ -1,5 +1,3 @@
-
-
 import sqlite3
 import os
 
@@ -32,10 +30,10 @@ def create_database():
     print("Database created successfully!")
 
 
-if __name__ == "__main__":
-    create_database()
-
 def save_prediction(image_name, predicted_sign):
+
+    # Ensure database and table exist
+    create_database()
 
     conn = sqlite3.connect(DB_PATH)
     cursor = conn.cursor()
@@ -49,3 +47,7 @@ def save_prediction(image_name, predicted_sign):
     conn.close()
 
     print("Prediction saved successfully!")
+
+
+if __name__ == "__main__":
+    create_database()
