@@ -1,5 +1,9 @@
 # AI Traffic Sign Recognition System
+## Live Demo
 
+Try the deployed application here:
+
+[AI Traffic Sign Recognition – Live App](https://ai-traffic-sign-recognition-qmlbppwpp7t4xx84vzxk7n.streamlit.app/)
 ## 1. Project Overview
 
 The AI Traffic Sign Recognition System is a machine learning application designed to identify traffic signs from uploaded images.
