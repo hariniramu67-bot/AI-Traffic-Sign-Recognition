@@ -1,0 +1,26 @@
+# Python virtual environments
+.venv/
+.venv_test/
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Dataset files
+Dataset/
+
+# Processed data
+processed/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment and secret files
+.env
+
+# System files
+.DS_Store
+Thumbs.db
